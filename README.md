@@ -8,7 +8,7 @@ This repository documents my hands-on exploration of **Artificial Intelligence S
 
 The project brings together Python implementations and Jupyter notebooks to explore how modern AI systems can be attacked, evaluated, and protected.
 
-My objective is to move beyond theoretical knowledge by studying security vulnerabilities at the implementation level, experimenting with adversarial techniques, understanding their underlying mechanisms, and examining practical defensive approaches.
+The objective is to move beyond theoretical knowledge by studying security vulnerabilities at the implementation level, experimenting with adversarial techniques, understanding their underlying mechanisms, and examining practical defensive approaches.
 
 The repository serves as a technical learning resource covering the intersection of:
 
