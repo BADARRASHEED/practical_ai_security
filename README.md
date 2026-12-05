@@ -2,11 +2,6 @@
 
 **Exploring AI vulnerabilities, adversarial machine learning, defensive techniques, and security evaluation through practical Python implementations.**
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-orange?logo=jupyter)
-![AI Security](https://img.shields.io/badge/Focus-AI%20Security-darkgreen)
-![Status](https://img.shields.io/badge/Project-Hands--On%20Learning-blueviolet)
-
 ## Overview
 
 This repository documents my hands-on exploration of **Artificial Intelligence Security**, based on the practical coding exercises presented in *Practical AI Security: A Hands-On Guide to Attacking, Defending, and Securing Modern AI Systems* by **Harriet Farlow**, published by No Starch Press in 2026.
